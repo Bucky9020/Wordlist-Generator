@@ -9,7 +9,7 @@ This tool allows you to generate **tens or hundreds of thousands of unique passw
 
 - 🧠 **Smart automatic generation** — combine names, numbers, and patterns intelligently.  
 - 🧩 **Customizable options** — include uppercase, lowercase, digits, and symbols.  
-- 🔢 **Flexible amount** — choose from presets (10K / 50K / 100K) or enter your own custom number.  
+- 🔢 **Flexible amount** — enter a custom number of outputs (e.g., 25000, 100000).  
 - 💾 **Save Wordlist** — choose where to save the generated file.  
 - 🔍 **Preview Size** — estimate wordlist size before generation.  
 - ⚡ **Fast generation** — optimized algorithm for speed and variety.  
@@ -19,10 +19,41 @@ This tool allows you to generate **tens or hundreds of thousands of unique passw
 
 ## 🖥️ Requirements
 
-Make sure you have **Python 3.x** installed on your system.
+- Python 3.x  
+- `tkinter` (usually preinstalled).  
+  If missing on Debian/Ubuntu:
+  ```bash
+  sudo apt install python3-tk
 
-You’ll also need `tkinter` (comes preinstalled with most Python versions).
+🚀 How to Run
+```  
+git clone https://github.com/Bucky9020/Wordlist-Generator.git
+cd Wordlist-Generator
+python3 bucky_wordlist_generator.py
+```
+🧑‍💻 Author
+Bucky
+⚠️ Disclaimer
+For educational and authorized security testing only. Do not use the generated lists for illegal activity. The author is not responsible for misuse.
 
-If not installed, run:
-```bash
-sudo apt install python3-tk
+
+---
+
+### Files you should upload to the repo
+Put these files in the repository root:
+
+- `bucky_wordlist_generator.py`  ← the final GUI script I gave you  
+- `README.md`  ← the file above  
+- `LICENSE`  ← (suggested: MIT — see content below)  
+- `.gitignore`  ← small useful ignore file
+
+---
+
+### Suggested `LICENSE` (MIT) — copy into file `LICENSE`
+
+MIT License
+
+Copyright (c) 2025 Bucky
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+... (standard MIT text) ...
